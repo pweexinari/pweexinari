@@ -4,7 +4,7 @@
 
 ![EYP Network](https://img.shields.io/badge/EYP__Network-ffffff?style=flat-square&labelColor=b23b3b&color=ffffff) safe team  
 
-![ITU AUV Team](https://img.shields.io/badge/ITU__AUV__Team-ffffff?style=flat-square&labelColor=b23b3b&color=ffffff) creative  
+![ITU AUV Team](https://img.shields.io/badge/ITU__AUV__Team-ffffff?style=flat-square&labelColor=b23b3b&color=ffffff) software  
 
 ---
 
